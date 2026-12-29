@@ -1,9 +1,9 @@
 cask "health-tick" do
   arch arm: "Apple-Silicon", intel: "Intel"
 
-  version "1.6.32"
-  sha256 arm:   "381b3679ffe5fcda6cf05022d0e72ab2006d4382af4f14951d42d390b97b56c9",
-         intel: "26235f07c8b3af338b22a83099061c8e829651893a7f4557485ab726b17596df"
+  version "1.6.33"
+  sha256 arm:   "5ecc9a01d67613c454cb20450bb79d928129cfbd62a24be003633b4e231eb998",
+         intel: "1290cadef22ceff304efc3a6aa41ffc4af569d56eb11b7016a29265170f649c2"
 
   url "https://github.com/lifedever/health-tick-release/releases/download/v#{version}/HealthTick-v#{version}-#{arch}.dmg"
   name "HealthTick"
